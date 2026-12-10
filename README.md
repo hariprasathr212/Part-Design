@@ -1,7 +1,7 @@
 # Part-Design
 Aim:
 
-To create a 3D solid model of the given component using 3DEXPERIENCE CATIA Part Design workbench by applying sketching and solid modelling features.
+To create a 3D solid model of the given component using 3DEXPERIENCE CATIA Part Design workbench by applying sketching and solid modelling features
 
 Procedure:
 1. Open the 3DEXPERIENCE CATIA software.
