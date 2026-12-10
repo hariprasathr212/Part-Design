@@ -1,4 +1,7 @@
 # Part-Design
+https://drive.google.com/file/d/1kqNAF2eVheF9elr-2PftfqPdWF_tMxkb/view?usp=sharing
+https://drive.google.com/file/d/19OoFs6FpMzCVm_3a1m5phPkL_SN62MF1/view?usp=drive_link
+https://drive.google.com/file/d/1D4gD8jyzwLO1p2oD94BZE1rrvzHHw-Ze/view?usp=drive_link
 
 
 
